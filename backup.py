@@ -41,7 +41,7 @@ REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
 CHUNK = 512 * 1024
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio"}
-
+a="map"
 
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
