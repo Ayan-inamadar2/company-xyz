@@ -41,7 +41,14 @@ REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
 CHUNK = 512 * 1024
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio"}
+def travel(place, distance, rate):
+    cost = distance * rate
+    return place, cost
 
+place, cost = travel("Goa", 500, 10)
+
+print("Destination:", place)
+print("Travel Cost: ₹", cost)
 
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
@@ -53,7 +60,6 @@ async def rc(*args):
                                              stderr=asyncio.subprocess.PIPE)
     out, err = await p.communicate()
     return p.returncode, out.decode(), err.decode()
-
 
 def classify(msg):
     m = msg.media
