@@ -213,6 +213,12 @@ async def main():
         log(f"Sleeping {wait} hours, then checking for new posts...")
         await asyncio.sleep(wait * 3600)
 
+def show_status():
+    print("\n--- Telegram Backup Status ---")
+    print("Backup is running...")
+    print("Files are being saved to Google Drive.")
+    print("Checking for new files automatically.")
 
+show_status()
 if __name__ == "__main__":
     asyncio.run(main())
