@@ -41,7 +41,23 @@ REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
 CHUNK = 512 * 1024
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio"}
+def main():
+    name = input("Enter your name: ").strip() or "Friend"
+    print(f"Hello, {name}! Welcome to Python.")
 
+    raw_number = input("Enter an integer: ").strip()
+    try:
+        number = int(raw_number)
+        if number % 2 == 0:
+            print(f"{number} is an even number.")
+        else:
+            print(f"{number} is an odd number.")
+    except ValueError:
+        print(f"'{raw_number}' is not a valid integer.")
+
+
+if __name__ == "__main__":
+    main()
 
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
