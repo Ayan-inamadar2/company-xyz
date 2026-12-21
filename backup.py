@@ -40,7 +40,7 @@ CONF = os.path.join(HOME, "rclone.conf")
 REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
 CHUNK = 512 * 1024
-FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio"}
+FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio","map":True}
 
 
 def log(*a):
