@@ -179,7 +179,7 @@ async def one_pass(client, entity):
     log(f"Round done. Saved {stats['ok']}, failed {stats['failed']}, total backed up {len(done)}.")
     return stats["failed"]
 
-
+print("pooja")
 async def main():
     os.makedirs(TMP, exist_ok=True)
     if not os.path.exists(CONF):
