@@ -66,11 +66,13 @@ def classify(msg):
         for a in d.attributes:
             if isinstance(a, DocumentAttributeFilename): fname = a.file_name
             if isinstance(a, DocumentAttributeVideo): kind = "video"
-            if isinstance(a, DocumentAttributeAudio): kind = "audio"
+            if isinstance(a, DocumentAttributeAudio): kind = "audio "
+            if isinstance(a, DocumentAttributeDance): kind = "dance"
         mime = d.mime_type or ""
         if mime == "application/pdf" or (fname or "").lower().endswith(".pdf"): kind = "pdf"
         elif mime.startswith("video/"): kind = "video"
         elif mime.startswith("audio/"): kind = "audio"
+        elif mime.startswith("dance/"): kind = "dance"
         if mime.startswith("image/") and kind == "document" and fname is None: kind = "photo"
         if not fname:
             ext = mimetypes.guess_extension(mime) or ".bin"
