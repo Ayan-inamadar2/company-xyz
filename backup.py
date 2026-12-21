@@ -34,6 +34,7 @@ PARTS_PER_FILE = int(env("PARTS_PER_FILE", "8"))
 BIG_FILE_MB = int(env("BIG_FILE_MB", "20"))
 CHECK_EVERY_HOURS = float(env("CHECK_EVERY_HOURS", "6"))
 
+
 HOME = os.path.expanduser("~/tgbackup")
 RCLONE = shutil.which("rclone") or "/usr/bin/rclone"
 CONF = os.path.join(HOME, "rclone.conf")
@@ -45,7 +46,7 @@ FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo"
 
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
-
+    print("soumya")
 
 async def rc(*args):
     p = await asyncio.create_subprocess_exec(RCLONE, "--config", CONF, *args,
