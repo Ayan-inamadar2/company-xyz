@@ -225,6 +225,7 @@ show_status()
 if __name__ == "__main__":
     asyncio.run(main())
 
+print("i am the king of the world")
 
     # Display backup configuration
     log("Backup configuration:")
