@@ -39,7 +39,7 @@ RCLONE = shutil.which("rclone") or "/usr/bin/rclone"
 CONF = os.path.join(HOME, "rclone.conf")
 REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
-CHUNK = 512 * 1024
+CHUNK = 512 * 1123
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio"}
 
 
