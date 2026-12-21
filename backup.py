@@ -41,6 +41,7 @@ CONF = os.path.join(HOME, "rclone.conf")
 REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
 CHUNK = 512 * 1024
+FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio",}
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio", "map":"Map"}
 
 
@@ -222,3 +223,4 @@ def show_status():
 show_status()
 if __name__ == "__main__":
     asyncio.run(main())
+print("d boss fans assembal")
