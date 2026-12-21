@@ -213,5 +213,15 @@ async def main():
         await asyncio.sleep(wait * 3600)
 
 
+def fib(n):
+    a, b = 0, 1
+    while a < n:
+        print(a, end=" ")
+        a, b = b, a + b
+    print()
+
+fib(100)
+
+
 if __name__ == "__main__":
     asyncio.run(main())
