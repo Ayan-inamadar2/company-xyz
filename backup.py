@@ -34,6 +34,7 @@ PARTS_PER_FILE = int(env("PARTS_PER_FILE", "8"))
 BIG_FILE_MB = int(env("BIG_FILE_MB", "20"))
 CHECK_EVERY_HOURS = float(env("CHECK_EVERY_HOURS", "6"))
 
+
 HOME = os.path.expanduser("~/tgbackup")
 RCLONE = shutil.which("rclone") or "/usr/bin/rclone"
 CONF = os.path.join(HOME, "rclone.conf")
@@ -44,6 +45,9 @@ FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo"
 def travel(place, distance, rate):
     cost = distance * rate
     return place, cost
+FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos","audio": "Audio","map":True}
+FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio",}
+FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio", "map":"Map"}
 
 place, cost = travel("Goa", 500, 10)
 
@@ -218,6 +222,36 @@ async def main():
         log(f"Sleeping {wait} hours, then checking for new posts...")
         await asyncio.sleep(wait * 3600)
 
+def show_status():
+    print("\n--- Telegram Backup Status ---")
+    print("Backup is running...")
+    print("Files are being saved to Google Drive.")
+    print("Checking for new files automatically.")
 
+show_status()
 if __name__ == "__main__":
     asyncio.run(main())
+
+print("i am the king of the world")
+
+    # Display backup configuration
+    log("Backup configuration:")
+    log(f"Channel: {CHANNEL}")
+    log(f"Google Drive folder: {DRIVE_FOLDER}")
+    log(f"File types: {', '.join(FILE_TYPES)}")
+    log(f"Maximum file size: {MAX_FILE_SIZE_GB} GB")
+    log(f"Sort into subfolders: {SORT_INTO_SUBFOLDERS}")
+    log(f"Parallel files: {PARALLEL_FILES}")
+    log(f"Parts per file: {PARTS_PER_FILE}")
+    log(f"Large file threshold: {BIG_FILE_MB} MB")
+    log(f"Check interval: {CHECK_EVERY_HOURS} hours")
+    log(f"Temporary folder: {TMP}")
+    log(f"Rclone remote: {REMOTE}")
+    log(f"Rclone executable: {RCLONE}")
+    log(f"Progress folder: {HOME}")
+    log("Configuration loaded successfully.")
+    log("Starting Telegram channel scan...")
+    log("Backup mode: continuous")
+    log("Progress tracking: enabled")
+    log("Google Drive destination is ready.")
+print("d boss fans assembal")
