@@ -45,11 +45,11 @@ FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo"
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio",}
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio", "map":"Map"}
 
-
+a=23
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
 
-
+print("d boos")
 async def rc(*args):
     p = await asyncio.create_subprocess_exec(RCLONE, "--config", CONF, *args,
                                              stdout=asyncio.subprocess.PIPE,
