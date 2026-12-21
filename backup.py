@@ -34,13 +34,14 @@ PARTS_PER_FILE = int(env("PARTS_PER_FILE", "8"))
 BIG_FILE_MB = int(env("BIG_FILE_MB", "20"))
 CHECK_EVERY_HOURS = float(env("CHECK_EVERY_HOURS", "6"))
 
+
 HOME = os.path.expanduser("~/tgbackup")
 RCLONE = shutil.which("rclone") or "/usr/bin/rclone"
 CONF = os.path.join(HOME, "rclone.conf")
 REMOTE = env("RCLONE_REMOTE", "gdrive")
 TMP = os.path.join(HOME, "tmp")
 CHUNK = 512 * 1024
-FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio"}
+FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio", "map":"Map"}
 
 
 def log(*a):
