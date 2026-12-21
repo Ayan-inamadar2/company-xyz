@@ -45,7 +45,7 @@ a="map"
 
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
-
+print("sakshi")
 
 async def rc(*args):
     p = await asyncio.create_subprocess_exec(RCLONE, "--config", CONF, *args,
