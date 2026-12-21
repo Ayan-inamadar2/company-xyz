@@ -45,6 +45,7 @@ FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo"
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio",}
 FOLDER_FOR = {"video": "Videos", "pdf": "PDFs", "document": "Documents", "photo": "Photos", "audio": "Audio", "map":"Map"}
 
+print("my friend is chu'y")
 
 def log(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
